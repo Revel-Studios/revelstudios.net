@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revel Studios | Creative Excellence</title>
+    <meta name="description" content="Revel Studios | High-end digital production and creative engineering.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@100;300;500;700;900&display=swap" rel="stylesheet">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="app">
+        <canvas id="bg-canvas"></canvas>
+
+        <main class="launcher-container">
+            <div class="content-wrapper">
+                <header class="hero-section">
+                    <div class="hero-spacer"></div>
+                </header>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">REVEL_SYSTEM_v1.0.4 // ONLINE</span>
+                </div>
+
+                <nav class="launcher-menu">
+                    <button class="menu-item" id="projects-btn">
+                        <span class="menu-label">PROJECTS</span>
+                        <span class="menu-desc">Explore our work</span>
+                    </button>
+                    <button class="menu-item" id="links-btn">
+                        <span class="menu-label">LINKS</span>
+                        <span class="menu-desc">Connect with us</span>
+                    </button>
+                </nav>
+
+                </nav>
+            </div>
+        </main>
+
+        <!-- Minimal Footer at the Bottom -->
+        <footer class="minimal-footer">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#privacy">Privacy</a>
+                    <span class="link-sep">//</span>
+                    <a href="#terms">Terms</a>
+                    <span class="link-sep">//</span>
+                    <a href="#legal">Legal</a>
+                </div>
+                <div class="footer-copyright">
+                    &copy; 2026 Revel Studios. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+
+        <!-- Custom Cursor -->
+        <div id="custom-cursor"></div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
