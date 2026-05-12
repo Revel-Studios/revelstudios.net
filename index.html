@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Revel Studios | Creative Excellence</title>
+    <title>Revel Studios | Architectural Excellence</title>
     <meta name="description" content="Revel Studios | High-end digital production and creative engineering.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@100;300;500;700;900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@100;300;500;700;900&display=swap"
+        rel="stylesheet">
     <script type="importmap">
         {
             "imports": {
@@ -18,56 +21,52 @@
         }
     </script>
 </head>
+
 <body>
     <div id="app">
         <canvas id="bg-canvas"></canvas>
 
-        <main class="launcher-container">
-            <div class="content-wrapper">
-                <header class="hero-section">
-                    <div class="hero-spacer"></div>
-                </header>
-
-                <div class="system-status">
-                    <span class="status-dot"></span>
-                    <span class="status-text">REVEL_SYSTEM_v1.0.4 // ONLINE</span>
+        <main class="main-interface">
+            <div class="side-panel left">
+                <div class="section-label">01 // PROJECTS</div>
+                <div class="project-status">
+                    <h2 class="coming-soon">COMING<br>SOON</h2>
+                    <p class="status-detail">ARCHIVE_v1.0 UNDER_CONSTRUCTION</p>
                 </div>
+            </div>
 
-                <nav class="launcher-menu">
-                    <button class="menu-item" id="projects-btn">
-                        <span class="menu-label">PROJECTS</span>
-                        <span class="menu-desc">Explore our work</span>
-                    </button>
-                    <button class="menu-item" id="links-btn">
-                        <span class="menu-label">LINKS</span>
-                        <span class="menu-desc">Connect with us</span>
-                    </button>
-                </nav>
+            <div class="hero-spacer"></div>
 
+            <div class="side-panel right">
+                <span class="section-label">02 // CONNECT</span>
+                <nav class="connect-nav">
+                    <a href="https://www.instagram.com/revelstudios.official/" target="_blank" class="nav-link"
+                        data-icon="instagram">INSTAGRAM</a>
+                    <a href="https://x.com/RevelStudiosX" target="_blank" class="nav-link" data-icon="x">TWITTER</a>
+                    <a href="https://discord.gg/WE4vFTRwcV" target="_blank" class="nav-link"
+                        data-icon="discord">DISCORD</a>
+                    <a href="https://github.com/Revel-Studios" target="_blank" class="nav-link"
+                        data-icon="github">GITHUB</a>
+                    <a href="https://modrinth.com/organization/revel" target="_blank" class="nav-link"
+                        data-icon="modrinth">MODRINTH</a>
+                    <a href="mailto:contact@revelstudios.net" class="nav-link" data-icon="email">EMAIL</a>
                 </nav>
             </div>
         </main>
 
-        <!-- Minimal Footer at the Bottom -->
-        <footer class="minimal-footer">
-            <div class="footer-content">
-                <div class="footer-links">
-                    <a href="#privacy">Privacy</a>
-                    <span class="link-sep">//</span>
-                    <a href="#terms">Terms</a>
-                    <span class="link-sep">//</span>
-                    <a href="#legal">Legal</a>
-                </div>
-                <div class="footer-copyright">
-                    &copy; 2026 Revel Studios. All Rights Reserved.
-                </div>
+        <footer class="studio-footer">
+            <div class="footer-legal">
+                <a href="#privacy">PRIVACY</a>
+                <a href="#terms">TERMS</a>
+                <a href="#legal">LEGAL</a>
+            </div>
+            <div class="footer-info">
+                &copy; 2026 REVEL STUDIOS. ALL RIGHTS RESERVED.
             </div>
         </footer>
-
-        <!-- Custom Cursor -->
-        <div id="custom-cursor"></div>
     </div>
 
     <script type="module" src="main.js"></script>
 </body>
+
 </html>
