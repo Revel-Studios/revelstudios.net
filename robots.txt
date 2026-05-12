@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /privacy
+Disallow: /terms
+Disallow: /legal
+Disallow: /404
+Allow: /
+
+Sitemap: https://revelstudios.net/sitemap.xml

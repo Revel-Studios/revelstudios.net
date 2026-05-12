@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#000000">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <title>Page not found</title>
+    <meta name="description"
+        content="The requested link is inactive. Return to the Revel Studios main hall for active software development and publishing coordinates.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://revelstudios.net/404">
+    <meta property="og:title" content="Page Not Found // Revel Studios">
+    <meta property="og:description" content="The requested coordinates are inactive. Return to the main hall.">
+    <meta property="og:image" content="https://revelstudios.net/social_share_card.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://revelstudios.net/404">
+    <meta property="twitter:title" content="Page Not Found // Revel Studios">
+    <meta property="twitter:description" content="The requested coordinates are inactive. Return to the main hall.">
+    <meta property="twitter:image" content="https://revelstudios.net/social_share_card.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@100;300;500;700;900&display=swap"
+        rel="stylesheet">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <style>
+        .error-footer-label {
+            z-index: 100;
+            text-align: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .back-nav {
+            position: fixed;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 9999;
+            /* Max priority */
+            pointer-events: auto;
+        }
+
+        .back-link {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 0.3rem;
+            font-weight: 900;
+            opacity: 0.5;
+            transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+            padding: 15px 30px;
+            /* Larger hit area */
+            display: inline-block;
+        }
+
+        .back-link:hover {
+            opacity: 1;
+            letter-spacing: 0.5rem;
+            color: #00ffff;
+            text-shadow: 2px 0 #ff00ff;
+        }
+
+        .error-label {
+            font-size: 0.6rem;
+            letter-spacing: 0.5rem;
+            color: rgba(255, 255, 255, 0.3);
+            text-transform: uppercase;
+            transition: all 1.8s cubic-bezier(0.19, 1, 0.22, 1);
+            transform: translateY(35vh);
+            /* Position near bottom initially */
+        }
+
+        .error-label.is-broken {
+            font-size: 1.5rem;
+            letter-spacing: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+            transform: translateY(0);
+            /* Perfect mathematical center */
+        }
+
+        .error-center-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+            pointer-events: none;
+        }
+
+        /* Global Screen Glitch - Mechanical Only */
+        @keyframes global-glitch {
+            0% {
+                transform: translate(0);
+            }
+
+            10% {
+                transform: translate(-2px, 1px);
+            }
+
+            20% {
+                transform: translate(2px, -1px);
+            }
+
+            30% {
+                transform: translate(-1px, -2px);
+            }
+
+            40% {
+                transform: translate(0);
+            }
+        }
+
+        .screen-corrupted #app {
+            animation: global-glitch 0.2s ease-in-out infinite;
+        }
+
+        /* Footer Sync */
+        .studio-footer {
+            opacity: 0.4;
+            transition: opacity 0.5s ease;
+            z-index: 9999;
+            pointer-events: auto;
+        }
+
+        .studio-footer:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="obsidian-theme">
+    <div id="app">
+        <canvas id="bg-canvas"></canvas>
+
+        <main class="main-interface">
+            <nav class="back-nav">
+                <a href="./" class="back-link">RETURN_TO_HOME</a>
+            </nav>
+
+            <div class="error-center-container">
+                <div class="error-label">PAGE NOT FOUND</div>
+            </div>
+        </main>
+
+        <footer class="studio-footer">
+            <div class="footer-legal">
+                <a href="privacy">PRIVACY</a>
+                <a href="terms">TERMS</a>
+                <a href="legal">LEGAL</a>
+            </div>
+            <div class="footer-info">
+                &copy; 2026 REVEL STUDIOS. ALL RIGHTS RESERVED.
+            </div>
+        </footer>
+    </div>
+
+    <script type="module" src="404-main.js"></script>
+</body>
+
+</html>
