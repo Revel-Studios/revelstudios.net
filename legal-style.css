@@ -1,0 +1,134 @@
+:root {
+    --bg-color: #050505;
+    --text-color: #ffffff;
+    --accent-color: #4285F4;
+    --dim-text: rgba(255, 255, 255, 0.5);
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.legal-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 8rem 2rem;
+    min-height: 100vh;
+}
+
+.back-nav {
+    position: fixed;
+    top: 3rem;
+    left: 3rem;
+    z-index: 100;
+}
+
+.back-link {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.2rem;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.back-link:hover {
+    opacity: 1;
+    letter-spacing: 0.3rem;
+}
+
+header {
+    margin-bottom: 4rem;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+}
+
+.last-updated {
+    font-size: 0.7rem;
+    letter-spacing: 0.1rem;
+    color: var(--dim-text);
+    text-transform: uppercase;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    letter-spacing: 0.1rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1.5rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+li::before {
+    content: '//';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-size: 0.8rem;
+}
+
+footer {
+    margin-top: 6rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    opacity: 0.3;
+    font-size: 0.7rem;
+    letter-spacing: 0.1rem;
+}
+
+@media (max-width: 768px) {
+    .legal-container {
+        padding: 6rem 1.5rem;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    .back-nav {
+        top: 2rem;
+        left: 2rem;
+    }
+}
